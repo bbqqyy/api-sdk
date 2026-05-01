@@ -6,7 +6,7 @@
 
     <groupId>com.bqy</groupId>
     <artifactId>api-client-sdk</artifactId>
-    <version>1.0.0-SNAPSHOT</version>
+    <version>1.0.0</version>
     <name>api-client-sdk</name>
     <description>Open API 平台客户端 SDK - 封装 API 调用、签名认证等核心功能</description>
     <packaging>jar</packaging>
